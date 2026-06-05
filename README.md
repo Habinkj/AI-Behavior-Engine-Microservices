@@ -1,25 +1,46 @@
 # AI Financial Behavior Engine
 
-A distributed, multi-cloud microservices architecture that analyzes user financial data using machine learning (K-Means Clustering) and generative AI to provide real-time behavioral insights.
+![Status](https://img.shields.io/badge/Status-Live-success)
+![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?logo=vercel)
+
+**Live Application:** [AI Finance Dashboard](https://finance-dashboard-ui-blond-omega.vercel.app/dashboard)
+
+A decoupled full-stack application that analyzes user financial data using K-Means Clustering and Generative AI to provide real-time, actionable behavioral insights.
 
 ## 🏗 System Architecture
 
-The application is split across three distinct cloud environments to optimize for performance, security, and ML processing.
+The system is built on a modern, separated 3-tier architecture:
 
-* **Frontend (Vercel):** React.js Single Page Application (SPA) handling secure JWT authentication and dynamic charting.
-* **Traffic Controller (Render):** Java Spring Boot REST API protecting endpoints with Spring Security and managing database transactions.
-* **AI Core (Render):** Python FastAPI service running Scikit-Learn (K-Means) for transaction clustering and Gemini 2.5 Flash for contextual financial advice.
-* **Database (Neon):** Cloud-native PostgreSQL storing hashed credentials (Bcrypt) and relational financial records.
+* **Frontend (Vercel):** React.js Single Page Application (SPA) handling dynamic charting and secure JWT session management.
+* **Core API (Render):** Java Spring Boot RESTful service managing business logic, secure endpoints, and database transactions.
+* **AI Microservice (Render):** Python FastAPI service running Scikit-Learn for transaction clustering and Google Gemini for contextual financial analysis.
+* **Database (Neon):** Serverless PostgreSQL for persistent storage and relational data management.
 
-## 🚀 Key Engineering Achievements
+## 🚀 Key Engineering Focus
 
-* **Multi-Cloud Orchestration:** Successfully routed cross-origin resource sharing (CORS) and data payloads across Vercel, Render, and Neon infrastructure.
-* **Algorithmic Data Pipeline:** Engineered a pipeline that extracts database rows in Java, serializes them via DTOs, and feeds them into a Python Scikit-Learn model for live multi-dimensional clustering.
-* **Generative AI Fusion:** Integrated the Gemini API to translate raw mathematical clustering data into human-readable, actionable financial intelligence.
-* **Zero-Downtime Deployments:** Handled "Cold Start" cloud resource limitations and asynchronous network timeouts between separated microservices.
+* **Service Decoupling:** Engineered asynchronous data pipelines bridging the Java transactional backend and the Python analytical service.
+* **Algorithmic Data Pipeline:** Developed a flow where Java extracts and serializes database records to feed a live Python Scikit-Learn model for multi-dimensional data clustering.
+* **Generative AI Fusion:** Translated raw mathematical clustering outputs from the ML model into human-readable financial intelligence via the Gemini API.
 
 ## 🛠 Tech Stack
 * **Frontend:** React, TailwindCSS, Axios, Chart.js
 * **Backend:** Java 21, Spring Boot, Spring Security, Hibernate/JPA
 * **AI/ML:** Python, FastAPI, Scikit-Learn, Google Gemini API
-* **Infrastructure:** PostgreSQL, Neon, Render, Vercel
+* **Infrastructure:** PostgreSQL (Neon), Render, Vercel
+
+## 📸 Preview
+*(Insert a high-quality screenshot or GIF of the dashboard here)*
+
+## 💻 Local Setup & Installation
+
+### Prerequisites
+* Java 21
+* Python 3.9+
+* Node.js & npm
+* PostgreSQL
+
+### Environment Variables
+*(List your required `.env` variables here, e.g., `GEMINI_API_KEY`, `DB_URL`, `JWT_SECRET`)*
+
+### Running Locally
+*(Provide clear steps on how to start the Frontend, the Spring Boot server, and the FastAPI server)*
