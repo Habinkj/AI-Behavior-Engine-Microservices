@@ -3,9 +3,16 @@
 ![Status](https://img.shields.io/badge/Status-Live-success)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?logo=vercel)
 
-**Live Application:** [AI Finance Dashboard](https://finance-dashboard-ui-blond-omega.vercel.app/dashboard)
+**🌐 Live Application:** [AI Finance Dashboard](https://finance-dashboard-ui-blond-omega.vercel.app/)
+
+> ### 🔑 Demo Credentials (Recommended for Reviewers)
+> To bypass registration and view the live AI clustering and Gemini analysis with pre-loaded transactional data, use the following test account:
+> * **Email:** test@test.com
+> * **Password:** password123
 
 A decoupled full-stack application that analyzes user financial data using K-Means Clustering and Generative AI to provide real-time, actionable behavioral insights.
+
+---
 
 ## 🏗 System Architecture
 
@@ -40,7 +47,13 @@ The system is built on a modern, separated 3-tier architecture:
 * PostgreSQL
 
 ### Environment Variables
-*(List your required `.env` variables here, e.g., `GEMINI_API_KEY`, `DB_URL`, `JWT_SECRET`)*
+Create a `.env` file in the respective directories with the following variables:
+* `GEMINI_API_KEY=`
+* `DB_URL=`
+* `DB_PASSWORD=`
+* `JWT_SECRET=`
 
 ### Running Locally
-*(Provide clear steps on how to start the Frontend, the Spring Boot server, and the FastAPI server)*
+1. **Frontend:** `cd frontend-react` -> `npm install` -> `npm run dev`
+2. **Java API:** `cd backend-java` -> `./mvnw spring-boot:run`
+3. **AI Core:** `cd ai-core-python` -> `pip install -r requirements.txt` -> `uvicorn main:app --reload`
